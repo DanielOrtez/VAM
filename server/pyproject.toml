@@ -12,6 +12,6 @@ dependencies = [
 [dependency-groups]
 dev = [
     "django-stubs[compatible-mypy]>=6.1.2",
-    "mypy>=2.4.0",
     "ruff>=0.17.2",
+    "ty>=1.0.0",
 ]
